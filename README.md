@@ -21,5 +21,7 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - ✨ **Scroll Reveal** — Sections animate into view as users scroll through the page.
 - 🔤 **Word Reveal** — Headings appear with staggered word-by-word animations.
 - 🧲 **Magnetic Buttons** — Interactive buttons respond subtly to pointer movement.
+- 🧭 **Smooth Navigation** — Navbar links navigate smoothly to the relevant page sections.
+
 
 ---
