@@ -24,5 +24,7 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - 🧭 **Smooth Navigation** — Navbar links navigate smoothly to the relevant page sections.
 - 🎠 **Smooth Carousel** — Animated transitions create a fluid content browsing experience.
 - 🔢 **Count-Up Statistics** — Numbers animate when statistics enter the viewport.
+- 🎨 **Modern UI** — Minimal layouts, soft gradients, scenic imagery, and consistent typography.
+- ♿ **Reduced Motion Support** — Respects user preferences for reduced animation.
 
 ---
