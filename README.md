@@ -28,3 +28,5 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - ♿ **Reduced Motion Support** — Respects user preferences for reduced animation.
 
 ---
+
+## 📂 Sections
