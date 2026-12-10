@@ -30,3 +30,5 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 ---
 
 ## 📂 Sections
+
+- **Navbar** — Provides access to the main sections and primary actions.
