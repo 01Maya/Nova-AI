@@ -38,4 +38,7 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - **Testimonial** — Features a customer quote and a link to read their story.
 - **Statistics** — Presents key productivity metrics with animated counters.
 - **Features** — Introduces smart task management, automated workflows, and AI-powered assistance.
+- **Usage Highlights** — Showcases user and completed-task figures.
+- **Final CTA** — Encourages visitors to try NOVA AI.
+- **Footer** — Contains company, product, resource, and supporting links.
 
