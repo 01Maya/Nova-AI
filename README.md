@@ -36,4 +36,6 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - **Trusted By** — Presents brand references and social proof.
 - **Productivity Statement** — Highlights the AI productivity message with an assistant CTA.
 - **Testimonial** — Features a customer quote and a link to read their story.
+- **Statistics** — Presents key productivity metrics with animated counters.
+- **Features** — Introduces smart task management, automated workflows, and AI-powered assistance.
 
