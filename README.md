@@ -42,3 +42,4 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - **Final CTA** — Encourages visitors to try NOVA AI.
 - **Footer** — Contains company, product, resource, and supporting links.
 
+---
