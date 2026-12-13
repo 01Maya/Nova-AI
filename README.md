@@ -43,3 +43,6 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - **Footer** — Contains company, product, resource, and supporting links.
 
 ---
+
+## 🛠️ Tech Stack
+
