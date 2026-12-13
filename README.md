@@ -50,3 +50,5 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 - **React** — Component-based UI development.
 - **CSS** — Component styling, responsive layouts, transitions, and visual effects.
 - **Custom UI Components** — Reusable `Button`, `Reveal`, and `SplitText` components.
+
+---
