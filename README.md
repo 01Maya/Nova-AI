@@ -64,3 +64,5 @@ https://nova-ai01.vercel.app/
 ---
 
 ## ⚙️ Installation
+
+Clone the repository and install the project dependencies:
