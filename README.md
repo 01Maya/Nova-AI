@@ -61,4 +61,6 @@ https://nova-ai01.vercel.app/
 
 ## 📸 Screenshot
 
+---
+
 ## ⚙️ Installation
