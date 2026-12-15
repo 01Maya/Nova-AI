@@ -66,3 +66,5 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 ## ⚙️ Installation
 
 Clone the repository and install the project dependencies:
+
+---
