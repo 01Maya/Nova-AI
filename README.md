@@ -69,4 +69,11 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 
 Clone the repository and install the project dependencies:
 
+```bash
+git clone <your-repository-url>
+cd <project-folder>
+npm install
+npm run dev
+```
+
 ---
