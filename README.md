@@ -61,6 +61,8 @@ Soft gradients, scenic imagery, and thoughtful spacing create a premium SaaS aes
 
 ## 📸 Screenshot
 
+<img width="1763" height="5119" alt="nova ai" src="https://github.com/user-attachments/assets/a5e0b52f-597c-485a-b7cd-5f9feaa329ac" />
+
 ---
 
 ## ⚙️ Installation
