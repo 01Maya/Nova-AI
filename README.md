@@ -75,5 +75,6 @@ cd <project-folder>
 npm install
 npm run dev
 ```
+Open the local URL shown in your terminal to view the website.
 
 ---
