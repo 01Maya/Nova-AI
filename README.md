@@ -83,4 +83,5 @@ Open the local URL shown in your terminal to view the website.
 
 The project can be deployed using **Vercel** or another platform that supports Next.js.
 
+Connect your GitHub repository to Vercel, configure the project settings if required, and deploy.
 
