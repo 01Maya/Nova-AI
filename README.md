@@ -81,3 +81,6 @@ Open the local URL shown in your terminal to view the website.
 
 ## 🌐 Deployment
 
+The project can be deployed using **Vercel** or another platform that supports Next.js.
+
+
