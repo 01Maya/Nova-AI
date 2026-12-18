@@ -85,3 +85,4 @@ The project can be deployed using **Vercel** or another platform that supports N
 
 Connect your GitHub repository to Vercel, configure the project settings if required, and deploy.
 
+---
