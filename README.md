@@ -87,4 +87,4 @@ Connect your GitHub repository to Vercel, configure the project settings if requ
 
 ---
 
-## 📄 License
+
